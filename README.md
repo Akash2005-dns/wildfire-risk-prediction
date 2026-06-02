@@ -1,7 +1,7 @@
 # Project Visualizations
 
 ## Correlation Heatmap
-![Heatmap](screenshots/heatmap.png)
+![Heatmap](screenshot/heatmap.png)
 
 ## Temperature Distribution
 ![Histogram](screenshots/histogram.png)
