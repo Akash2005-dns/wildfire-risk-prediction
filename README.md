@@ -7,7 +7,7 @@
 ![Histogram](screenshot/histogram.png)
 
 ## Temperature vs Humidity
-![Scatter Plot](screenshots/scatter_plot.png)
+![Scatter Plot](screenshot/scatter_plot.png)
 
 ## Wildfire Trend Analysis
 ![Trend](screenshots/wildfire_trend.png)
