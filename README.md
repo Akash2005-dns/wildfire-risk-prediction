@@ -13,4 +13,4 @@
 ![Trend](screenshot/wildfire_trend.png)
 
 ## Wildfire Causes
-![Causes](screenshots/wildfire_causes.png)
+![Causes](screenshot/wildfire_causes.png)
