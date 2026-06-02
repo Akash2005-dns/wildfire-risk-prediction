@@ -10,7 +10,7 @@
 ![Scatter Plot](screenshot/scatter_plot.png)
 
 ## Wildfire Trend Analysis
-![Trend](screenshots/wildfire_trend.png)
+![Trend](screenshot/wildfire_trend.png)
 
 ## Wildfire Causes
 ![Causes](screenshots/wildfire_causes.png)
