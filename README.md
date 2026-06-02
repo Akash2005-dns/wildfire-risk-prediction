@@ -4,7 +4,7 @@
 ![Heatmap](screenshot/heatmap.png)
 
 ## Temperature Distribution
-![Histogram](screenshots/histogram.png)
+![Histogram](screenshot/histogram.png)
 
 ## Temperature vs Humidity
 ![Scatter Plot](screenshots/scatter_plot.png)
