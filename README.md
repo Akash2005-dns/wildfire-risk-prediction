@@ -154,9 +154,9 @@ Evaluation & Insights
 ## Wildfire Trend Analysis
 ![Trend](screenshot/wildfire_trend.png)
 
+## Wildfire Causes
+![Causes](screenshot/wildfire_causes.png)
+
 ## 📚 Conclusion
 
 This project successfully demonstrated the complete Machine Learning workflow including data exploration, preprocessing, visualization, model building, evaluation, and wildfire trend analysis. The study provided valuable insights into wildfire behavior and environmental factors affecting wildfire risk.
-
-## Wildfire Causes
-![Causes](screenshot/wildfire_causes.png)
