@@ -79,30 +79,6 @@ Evaluation & Insights
 
 ---
 
-## 📈 Visualizations
-
-### Correlation Heatmap
-
-![Heatmap](screenshots/heap.png)
-
-### Temperature Distribution
-
-![Histogram](screenshots/histo.png)
-
-### Temperature vs Humidity
-
-![Scatter Plot](screenshots/scatter.png)
-
-### Wildfire Trend Analysis
-
-![Trend](screenshots/trend.png)
-
-### Wildfire Causes
-
-![Causes](screenshots/cause.png)
-
----
-
 ## 🤖 Machine Learning Models
 
 ### Logistic Regression
